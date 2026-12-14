@@ -50,35 +50,37 @@ const portfolioProjects = [
   }
 ];
 
+/* English translations of selected client reviews from the supplied review screenshots.
+   Keep the wording faithful to the original Arabic; all reviews are attributed to Mostaql. */
 const clientTestimonials = [
   {
-    quote: "Fatma is highly professional, creative, and collaborative. She delivers the work with care and makes the process smooth.",
+    quote: "Fatma is hardworking and genuinely committed to the success of the project. She went beyond what was expected, both in the quality of the information and in her continuous follow-up until completion. I recommend working with her.",
     source: "Mostaql client",
-    context: "Project collaboration"
+    context: "Commitment & quality"
   },
   {
-    quote: "She is organized and professional, and completed the work on time. Thank you for the excellent effort.",
-    source: "Mostaql client",
-    context: "Timely delivery"
-  },
-  {
-    quote: "Fatma was committed to the success of the project, attentive to data quality, and consistent in following up until completion.",
-    source: "Mostaql client",
-    context: "Project delivery"
-  },
-  {
-    quote: "A great experience: responsive, respectful, quick to understand the requirements, and focused on delivering a strong result.",
+    quote: "Working with Fatma was an excellent experience. She is cooperative, respectful, quick to understand requirements, and pleasant to work with throughout. The result was excellent, and I look forward to collaborating again.",
     source: "Mostaql client",
     context: "Client experience"
   },
   {
-    quote: "She pays close attention to detail, communicates clearly, and delivers the project efficiently while maintaining the agreed requirements.",
+    quote: "Fatma combines strong professionalism with a high level of attention to detail. She delivered the project quickly while maintaining the agreed specifications and requirements.",
     source: "Mostaql client",
-    context: "Communication & execution"
+    context: "Professional delivery"
   },
   {
-    quote: "I recommend working with Fatma for her professionalism, integrity, commitment to deadlines, and quality of work.",
+    quote: "Professional and well-organized. Thank you for completing the work on time.",
     source: "Mostaql client",
-    context: "Client recommendation"
+    context: "Organization & deadlines"
+  },
+  {
+    quote: "I recommend working with Engineer Fatma. She is committed to deadlines and brings professional creativity to her work.",
+    source: "Mostaql client",
+    context: "Recommendation"
+  },
+  {
+    quote: "A very professional, creative, and collaborative experience. Thank you for the excellent work.",
+    source: "Mostaql client",
+    context: "Collaboration"
   }
 ];
