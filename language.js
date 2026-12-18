@@ -2,10 +2,10 @@
   const navEnglish = ["About","Projects","Services","Experience","Testimonials","Education","Certificates","Skills"];
   const navArabic = ["نبذة عني","المشاريع","الخدمات","الخبرة","آراء العملاء","التعليم","الشهادات","المهارات"];
   const pairs = [
-    [".nav-contact","Let's Talk","لنتحدث"],
+    [".nav-contact","Let's Talk <span>↗</span>","لنتحدث <span>↗</span>"],
     [".hero h1","Turning scattered data into <em>actionable</em> business insights.","أحوّل البيانات المتفرقة إلى <em>رؤى عملية</em> تدعم قرارات الأعمال."],
     [".hero-lead","I help business owners and teams bring clarity to their data, automate recurring reports, and make better-informed decisions through practical analytics and business intelligence solutions.","أساعد أصحاب الأعمال والفرق على تنظيم بياناتهم، وأتمتة التقارير الدورية، واتخاذ قرارات أفضل من خلال حلول عملية لتحليل البيانات وذكاء الأعمال."],
-    [".hero-actions .button-green","Explore my work","استكشف أعمالي"],[".hero-actions .button-outline","Get in touch","تواصل معي"],
+    [".hero-actions .button-green","Explore my work <span>↗</span>","استكشف أعمالي <span>↗</span>"],[".hero-actions .button-outline","Get in touch <span>↗</span>","تواصل معي <span>↗</span>"],
     [".hero-meta span:first-child","Remote · Worldwide","عن بُعد · حول العالم"],[".hero-meta span:last-child","Open to freelance & remote roles","متاحة للعمل الحر والفرص عن بُعد"],
     [".profile-card-top>span:first-child","MY APPROACH","منهجي في العمل"],[".profile-kicker","BUSINESS-FIRST ANALYTICS","تحليل يبدأ من احتياج العمل"],
     [".profile-card-main h2","Understand the challenge.<br><em>Make data useful.</em>","افهم التحدي أولاً.<br><em>واجعل البيانات مفيدة.</em>"],
@@ -19,7 +19,7 @@
     ["#about .text-link","Connect on LinkedIn","تواصل معي عبر LinkedIn"],
     ["#work .section-heading-row h2","Work that connects data<br>to <em>business outcomes.</em>","أعمال تربط البيانات<br><em>بنتائج الأعمال.</em>"],
     ["#work .section-heading-row>p","A selection of analytics and BI projects demonstrating how I approach business questions, data challenges, and decision support.","مجموعة من مشاريع تحليل البيانات وذكاء الأعمال توضح منهجي في فهم أسئلة العمل وتحديات البيانات ودعم اتخاذ القرار."],
-    [".work-footer span","More projects and technical details","المزيد من المشاريع والتفاصيل التقنية"],[".work-footer a","Explore GitHub","استكشف GitHub"],
+    [".work-footer span","More projects and technical details","المزيد من المشاريع والتفاصيل التقنية"],[".work-footer a","Explore GitHub <span>↗</span>","استكشف GitHub <span>↗</span>"],
     ["#services .section-heading-row h2","Practical solutions.<br><em>Measurable value.</em>","حلول عملية.<br><em>وقيمة قابلة للقياس.</em>"],
     ["#services .section-heading-row>p","Choose the right solution for the business problem, existing data, and the decisions your team needs to make.","اختيار الحل المناسب يبدأ من مشكلة العمل والبيانات المتاحة والقرارات التي يحتاج فريقك إلى اتخاذها."],
     ["#services .service-item:nth-child(1) h3","Business Intelligence & Dashboards","ذكاء الأعمال ولوحات المعلومات"],
@@ -52,16 +52,16 @@
     [".certification-card:nth-child(3) h3","Agentic Business Analysis Bootcamp","معسكر تحليل الأعمال Agentic"],[".certification-card:nth-child(3) p","Requirements engineering, stakeholder analysis, process modeling, agile user stories, and AI-assisted business analysis.","هندسة المتطلبات وتحليل أصحاب المصلحة ونمذجة العمليات وقصص المستخدم الرشيقة وتحليل الأعمال بمساعدة الذكاء الاصطناعي."],
     [".certification-card:nth-child(4) h3","AI Career Essentials","أساسيات المسار المهني للذكاء الاصطناعي"],[".certification-card:nth-child(4) p","AI-augmented professional development skills for the digital age.","مهارات التطوير المهني المدعومة بالذكاء الاصطناعي للعصر الرقمي."],
     [".certification-card:nth-child(5) h3","Delivering Quality Work with Agility","تقديم عمل عالي الجودة بمرونة"],[".certification-card:nth-child(5) p","Course certificate issued by IBM through Coursera · July 2025.","شهادة إتمام دورة مقدمة من IBM عبر Coursera · يوليو 2025."],
-    [".certifications-link a","More certificates on LinkedIn","المزيد من الشهادات على LinkedIn"],
+    [".certifications-link a","More certificates on LinkedIn <span>↗</span>","المزيد من الشهادات على LinkedIn <span>↗</span>"],
     ["#skills .toolkit-inner h2","Business thinking.<br>Technical <em>execution.</em>","تفكير تجاري.<br><em>وتنفيذ تقني.</em>"],
     [".skills-intro","A practical mix of analytical, technical, and business skills to move from raw data to useful decisions.","مزيج عملي من المهارات التحليلية والتقنية ومهارات الأعمال لتحويل البيانات الخام إلى قرارات مفيدة."],
     [".toolkit-groups>div:nth-child(1) small","BI & DATA VISUALIZATION","ذكاء الأعمال وتصوير البيانات"],[".toolkit-groups>div:nth-child(2) small","DATA ANALYSIS & PREPARATION","تحليل البيانات وتجهيزها"],[".toolkit-groups>div:nth-child(3) small","GOOGLE WORKSPACE & AUTOMATION","Google Workspace والأتمتة"],[".toolkit-groups>div:nth-child(4) small","BUSINESS & ANALYTICAL","مهارات الأعمال والتحليل"],
     [".contact-copy h2","Have a business challenge<br>to solve with <em>data?</em>","هل لديك تحدٍ في العمل<br>يمكن حله <em>بالبيانات؟</em>"],
     [".contact-copy>p","Tell me what you’re working on. Share a little about your business needs, and I’ll get back to you by email.","أخبرني بما تعمل عليه وشارك بعض التفاصيل عن احتياجات عملك، وسأعاود التواصل معك عبر البريد الإلكتروني."],
     [".contact-direct a:nth-child(3)","Connect professionally","تواصل مهنيًا"],
-    [".contact-form label[for='contact-name']","Your name","الاسم"],["#contact-name","How should I address you?","كيف يمكنني مناداتك؟"],
-    [".contact-form label[for='contact-email']","Work email","بريد العمل"],[".contact-form label[for='contact-company']","Company (optional)","الشركة (اختياري)"],["#contact-company","Your company or organization","اسم الشركة أو المؤسسة"],
-    [".contact-form label[for='contact-message']","How can I help?","كيف يمكنني مساعدتك؟"],["#contact-message","Tell me a little about your project or business challenge...","أخبرني قليلاً عن مشروعك أو التحدي الذي تواجهه في العمل..."],
+    [".contact-form label[for='contact-name']","Your name","الاسم"],
+    [".contact-form label[for='contact-email']","Work email","بريد العمل"],[".contact-form label[for='contact-company']","Company (optional)","الشركة (اختياري)"],
+    [".contact-form label[for='contact-message']","How can I help?","كيف يمكنني مساعدتك؟"],
     [".contact-submit","Send message","إرسال الرسالة"],[".form-note","Your message will be sent directly to my email.","ستصل رسالتك مباشرة إلى بريدي الإلكتروني."],
     [".footer-top>p","Data Analyst · BI Developer","محللة بيانات · مطورة ذكاء أعمال"],[".footer-top>a:last-child","Find me on Mostaql","تجدني على مستقل"],[".footer-bottom>a","Back to top ↑","العودة للأعلى ↑"],[".footer-bottom>span:last-child","Built around business impact.","نركز على أثر الأعمال."]
   ];
@@ -107,7 +107,7 @@
     const expertiseEn = [["Business Intelligence","Interactive dashboards · KPI tracking · Performance monitoring"],["Reporting Automation","Automated reporting · Data workflows · Process efficiency"],["Data Analysis","Data cleaning · EDA · Business insights · Recommendations"]];
     document.querySelectorAll(".expertise-row>div").forEach((el,i) => {el.querySelector("b").textContent=(ar?expertiseAr:expertiseEn)[i][0];el.querySelector("small").textContent=(ar?expertiseAr:expertiseEn)[i][1];});
     document.querySelectorAll(".project-card").forEach((el,i) => {
-      if (!ar) return; const p=projectsAr[i]; if(!p)return;
+      if (!ar) { const p=portfolioProjects[i]; if(!p)return; const type=el.querySelector('.project-type'); const title=el.querySelector('.project-body h3'); const desc=el.querySelector('.project-body p'); const meta=el.querySelector('.project-meta span:last-child'); if(type)type.textContent=p.category;if(title)title.textContent=p.title;if(desc)desc.textContent=p.summary;if(meta)meta.textContent=p.disclaimer;const links=el.querySelectorAll('.project-links a');if(links[0])links[0].textContent='Project details ↗';if(links[1])links[1].textContent='View dashboard ↗';return;} const p=projectsAr[i]; if(!p)return;
       el.querySelector(".project-type").textContent=p[0];el.querySelector(".project-body h3").textContent=p[1];el.querySelector(".project-body p").textContent=p[2];el.querySelector(".project-meta span:last-child").textContent=p[3];
       const links=el.querySelectorAll(".project-links a");if(links[0])links[0].textContent="تفاصيل المشروع ↗";if(links[1])links[1].textContent="عرض لوحة المعلومات ↗";
     });
@@ -118,6 +118,9 @@
     });
     document.querySelectorAll(".certification-info b").forEach(el=>el.textContent=ar?"عرض الشهادة ↗":"View certificate ↗");
     document.querySelectorAll(".service-item>small").forEach((el,i)=>el.textContent=["Power BI · Looker Studio · Excel","Google Sheets · Apps Script · Excel","SQL · Excel · Python · Power Query","Google Forms · Sheets · Looker Studio"][i]);
+    document.getElementById("contact-name").placeholder=ar?"كيف يمكنني مناداتك؟":"How should I address you?";
+    document.getElementById("contact-company").placeholder=ar?"اسم الشركة أو المؤسسة":"Your company or organization";
+    document.getElementById("contact-message").placeholder=ar?"أخبرني قليلاً عن مشروعك أو التحدي الذي تواجهه في العمل...":"Tell me a little about your project or business challenge...";
     const toggle=document.querySelector(".language-toggle");
     toggle.innerHTML=ar?"<svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'></circle><path d='M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18'></path></svg><span>English</span>":"<svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'></circle><path d='M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18'></path></svg><span>العربية</span>";
     toggle.setAttribute("aria-label",ar?"Switch language to English":"Switch language to Arabic");
