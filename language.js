@@ -63,7 +63,7 @@
     [".contact-form label[for='contact-email']","Work email","بريد العمل"],[".contact-form label[for='contact-company']","Company (optional)","الشركة (اختياري)"],
     [".contact-form label[for='contact-message']","How can I help?","كيف يمكنني مساعدتك؟"],
     [".contact-submit","Send message","إرسال الرسالة"],[".form-note","Your message will be sent directly to my email.","ستصل رسالتك مباشرة إلى بريدي الإلكتروني."],
-    [".footer-top>p","Data Analyst · BI Developer","محللة بيانات · مطورة ذكاء أعمال"],[".footer-top>a:last-child","Find me on Mostaql","تجدني على مستقل"],[".footer-bottom>a","Back to top ↑","العودة للأعلى ↑"],[".footer-bottom>span:last-child","Built around business impact.","نركز على أثر الأعمال."]
+    [".footer-top>p","Data Analyst · BI Developer","محللة بيانات · مطورة ذكاء أعمال"],[".footer-top>a:nth-of-type(2)","Find me on Mostaql ↗","تجدني على مستقل ↗"],[".footer-top>a:nth-of-type(3)","View my Upwork profile ↗","شاهد ملفي على Upwork ↗"],[".footer-top>a:nth-of-type(4)","Find me on Khamsat ↗","تجدني على خمسات ↗"],[".footer-bottom>a","Back to top ↑","العودة للأعلى ↑"],[".footer-bottom>span:last-child","Built around business impact.","نركز على أثر الأعمال."]
   ];
   const sectionLabels = {
     "01 / ABOUT":"01 / نبذة عني","02 / SELECTED WORK":"02 / نماذج من الأعمال","03 / SERVICES":"03 / الخدمات",
